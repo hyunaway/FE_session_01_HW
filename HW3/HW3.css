@@ -1,0 +1,127 @@
+.container {
+    width: 820px;
+    color: orange;
+    background-color: black;
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    grid-template-rows: repeat(4, auto);
+}
+
+.area1 {
+    border: 1px solid white;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: 1 / 4;
+    grid-row: 1 / 2;
+    font-size: 23px;
+}
+
+.area2 {
+    border: 1px solid white;
+    width: 250px;
+    grid-column: 1 / 2;
+    grid-row: 2 / 5;
+    display: grid;
+    grid-template-columns: repeat(7, auto);
+    grid-template-rows: repeat(6, auto)
+}
+
+.heart1 {
+    grid-column: 2 / 4;
+    grid-row: 1 / 2;
+    background-color: orange;
+}
+
+.heart2 {
+    grid-column: 5 / 7;
+    grid-row: 1 / 2;
+    background-color: orange
+}
+
+.heart3 {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    background-color: orange
+}
+
+.heart4 {
+    grid-column: 4 / 5;
+    grid-row: 2 / 3;
+    background-color: orange
+}
+
+.heart5 {
+    grid-column: 7 / 8;
+    grid-row: 2 / 3;
+    background-color: orange
+}
+
+.heart6 {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+    background-color: orange
+}
+
+.heart7 {
+    grid-column: 7 / 8;
+    grid-row: 3 / 4;
+    background-color: orange
+}
+
+.heart8 {
+    grid-column: 2 / 3;
+    grid-row: 4 / 5;
+    background-color: orange
+}
+
+.heart9 {
+    grid-column: 6 / 7;
+    grid-row: 4 / 5;
+    background-color: orange
+}
+
+.heart10 {
+    grid-column: 3 / 4;
+    grid-row: 5 / 6;
+    background-color: orange
+}
+
+.heart11 {
+    grid-column: 5 / 6;
+    grid-row: 5 / 6;
+    background-color: orange
+}
+
+.heart12 {
+    grid-column: 4 / 5;
+    grid-row: 6 / 7;
+    background-color: orange
+}
+
+.area3 {
+    border: 1px solid white;
+    width: 566px;
+    grid-column: 2 / 4;
+    grid-row: 2 / 4;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.list {
+    font-size: 15px;
+}
+
+.area4 {
+    border: 1px solid white;
+    height: 120px;
+    width: 566px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: 2 / 4;
+    grid-row: 4 / 5;
+    font-size: 23px;
+}

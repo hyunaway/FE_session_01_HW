@@ -1,0 +1,84 @@
+.instagram {
+    width: 450px;
+    background-color: black;
+    color:white;
+    display: flex;
+    flex-direction: column;;
+}
+
+.insta-header {
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#profie {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+}
+
+.header-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  line-height: 1.2;
+  gap: 2px;
+}
+
+.header-text p {
+    margin: 0;
+    font-size: 15px;
+}
+
+.header-button {
+    font-size: 24px;
+}
+
+.insta-image img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+#marly {
+    width: 450px;
+    height: 550px;
+}
+
+.insta-icons {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 14px;
+  font-size: 24px;
+}
+
+.icons-left {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.insta-information {
+  padding: 0 14px;
+  line-height: 1.5;
+}
+
+.date {
+  color: gray;
+  font-size: 12px;
+}
+
+.insta-information p {
+    margin: 0 0 10px 0;
+}
